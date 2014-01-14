@@ -2,6 +2,7 @@ This page demonstrates the performance of LinqOptimizer in C# and F# compared to
 * The `CLR/.NET 4.5.1` version on a Windows Server 2012 R2 machine.
 * The `Mono JIT compiler 3.0.4` on a openSUSE 12.3 machine using the _sgen_ garbage collector.
 * The machine used is a Windows Azure VM of _Extra Large_ size (8 cores, 14GB memory).
+* The `LinqOptimizer 0.4.8` development version.
 
 In the following benchmarks we compare:
 * The sequential/parallel Linq implementation in C#, with the sequential/parallel LinqOptimizer implementation.
@@ -17,4 +18,7 @@ The source code of the benchmarks can be found in the _[benchmarks](https://gith
 * **Pythagorean triples**. Compute the number of Pythegorean triples bellow 1,000.
 
 ## Benchmarks
+
 ## Notes
+\* The sequential Linq GroupBy test in mono failed to complete in reasonable time.
+\** The LinqOptimizer Pythagorean test in F# is slower than the Seq/PLinq equivalent due to the fact that some F# lambdas are not optimized in this version.
