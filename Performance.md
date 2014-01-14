@@ -18,6 +18,16 @@ The source code of the benchmarks can be found in the _[benchmarks](https://gith
 * **Pythagorean triples**. Compute the number of Pythegorean triples bellow 1,000.
 
 ## Benchmarks
+![](images/cs-sum.png)
+![](images/cs-ssq.png)
+![](images/cs-cart.png)
+![](images/cs-group.png)
+![](images/cs-pyth.png)
+![](images/fs-sum.png)
+![](images/fs-ssq.png)
+![](images/fs-cart.png)
+![](images/fs-group.png)
+![](images/fs-pyth.png)
 
 ## Notes
 \* The sequential Linq GroupBy test in mono failed to complete in reasonable time.
