@@ -21,4 +21,5 @@ The source code of the benchmarks can be found in the _[benchmarks](https://gith
 
 ## Notes
 \* The sequential Linq GroupBy test in mono failed to complete in reasonable time.
+
 \** The LinqOptimizer Pythagorean test in F# is slower than the Seq/PLinq equivalent due to the fact that some F# lambdas are not optimized in this version.
