@@ -1,6 +1,6 @@
 This page demonstrates the performance of LinqOptimizer in C# and F# compared to the Linq and F# Seq implementations respectively. In the benchmarks we used :
 * The _CLR/.NET 4.5.1_ version on a Windows Server 2012 R2 machine.
-* The _Mono JIT compiler 3.0.4_ on a openSUSE 12.3 machine.
+* The _Mono JIT compiler 3.0.4_ on a openSUSE 12.3 machine using the _sgen_ garbage collector.
 * The machine used is a Windows Azure VM of _Extra Large_ size (8 cores, 14GB memory).
 
 In the following benchmarks we compare:
