@@ -8,7 +8,7 @@ In the following benchmarks we compare:
 * The sequential/parallel Linq implementation in C#, with the sequential/parallel LinqOptimizer implementation.
 * The sequential F# Seq implementation with the sequential LingOptimizer F# implementation, and the PLinq in F# with the parallel LinqOptimizer F#.
 
-The source code of the benchmarks can be found in the _[benchmarks](https://github.com/palladin/LinqOptimizer/tree/benchmarks)_ branch.
+The source code of the benchmarks can be found in the _[benchmarks](https://github.com/nessos/LinqOptimizer/tree/benchmarks)_ branch.
 
 ## Benchmarks description
 * **Sum**. Compute the sum 200,000,000 random floating point values.
